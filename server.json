@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.booqinq/mcp-server",
+  "title": "Booqinq",
+  "description": "Booking, calendar, and client operations for salons, barbershops, spas, and service businesses.",
+  "version": "1.0.0",
+  "websiteUrl": "https://booqinq.com/integrations/api-webhooks-mcp",
+  "icons": [
+    {
+      "src": "https://booqinq.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.booqinq.com/mcp"
+    }
+  ]
+}

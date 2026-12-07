@@ -1,0 +1,11 @@
+{
+  "name": "booqinq",
+  "version": "1.0.0",
+  "description": "Connect Gemini CLI to Booqinq's hosted remote MCP server for appointment, calendar, and client operations.",
+  "mcpServers": {
+    "booqinq": {
+      "httpUrl": "https://mcp.booqinq.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
